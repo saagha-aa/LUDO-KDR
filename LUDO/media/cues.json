@@ -1,0 +1,121 @@
+{
+  "intro": {
+    "duration": 5.4,
+    "pawn_land": [
+      0.83,
+      1.08,
+      1.33,
+      1.58
+    ],
+    "dice_throw_start": 1.45,
+    "dice_impacts": [
+      1.98,
+      2.32,
+      2.56,
+      2.8
+    ],
+    "dice_settle_burst": 2.8,
+    "letter_pop": [
+      2.85,
+      3.05,
+      3.25,
+      3.45
+    ],
+    "light_sweep": [
+      3.78,
+      4.4
+    ],
+    "confetti_burst": 3.62,
+    "pawn_wave": [
+      3.95,
+      4.6
+    ]
+  },
+  "match_start": {
+    "duration": 4.5,
+    "banners_in": 0.0,
+    "vs_slam": 0.8,
+    "banners_out": [
+      1.4,
+      1.85
+    ],
+    "board_drop_impact": 2.45,
+    "tile_ripple": [
+      2.2,
+      2.9000000000000004
+    ],
+    "yards_inflate": 2.1,
+    "pawns_drop": [
+      3.05,
+      4.109999999999999
+    ],
+    "ready_burst": 3.75
+  },
+  "win": {
+    "duration": 5.8,
+    "confetti_cannons": [
+      0.35,
+      1.75,
+      3.1
+    ],
+    "trophy_rise": [
+      0.55,
+      1.45
+    ],
+    "trophy_impact": 1.4,
+    "letter_pop": [
+      1.45,
+      1.53,
+      1.62,
+      1.71,
+      1.79,
+      1.88,
+      1.96
+    ],
+    "trophy_shine": [
+      [
+        1.9,
+        2.6
+      ],
+      [
+        4.0,
+        4.7
+      ]
+    ],
+    "fireworks": [
+      0.9,
+      1.35,
+      2.0,
+      2.55,
+      3.0,
+      3.55,
+      4.1,
+      4.5
+    ],
+    "pawn_hops_start": 2.0
+  },
+  "lose": {
+    "duration": 4.6,
+    "pawn_hop_in": [
+      0.3,
+      1.0
+    ],
+    "pawn_slump_squash": 1.0,
+    "cloud_in": [
+      1.2,
+      2.0
+    ],
+    "rain_start": 1.9,
+    "letters": [
+      1.9,
+      1.97,
+      2.04,
+      2.11,
+      2.18,
+      2.25,
+      2.32,
+      2.39,
+      2.46
+    ]
+  }
+}

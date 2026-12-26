@@ -1,0 +1,32 @@
+/*
+  Cache policy:
+  - Sounds and logo art never change under the same name; URLs carry ?v=BUILD, so they can be cached for a year.
+  - HTML, CSS and JS must be revalidated on every deploy so a new build is picked up at once.
+  - The site is flat: every sound and logo sits in the site root (GitHub web upload keeps no subfolders).
+*/
+/*.wav
+  Cache-Control: public, max-age=31536000, immutable
+/*.mp3
+  Cache-Control: public, max-age=31536000, immutable
+/*.ogg
+  Cache-Control: public, max-age=31536000, immutable
+/ludo-wordmark.svg
+  Cache-Control: public, max-age=31536000, immutable
+/favicon.svg
+  Cache-Control: public, max-age=31536000, immutable
+/sounds/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/media/*
+  Cache-Control: public, max-age=604800
+/*.html
+  Cache-Control: no-cache, must-revalidate
+/index.html
+  Cache-Control: no-cache, must-revalidate
+/*.css
+  Cache-Control: no-cache, must-revalidate
+/*.js
+  Cache-Control: no-cache, must-revalidate
+/manifest.webmanifest
+  Cache-Control: no-cache, must-revalidate

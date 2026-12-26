@@ -1,0 +1,8 @@
+{
+  "yards": [
+    { "file": "yard-1.jpg", "name": "Rashid Khan", "credit": "Animated portrait supplied by the project (Photos.zip)" },
+    { "file": "yard-2.jpg", "name": "Mohammad Nabi", "credit": "Animated portrait supplied by the project (Photos.zip)" },
+    { "file": "yard-3.jpg", "name": "Ibrahim Zadran", "credit": "Animated portrait supplied by the project (Photos.zip)" },
+    { "file": "yard-4.jpg", "name": "Rahmanullah Gurbaz", "credit": "Animated portrait supplied by the project (Photos.zip)" }
+  ]
+}
